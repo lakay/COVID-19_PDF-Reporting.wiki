@@ -7,6 +7,7 @@ Hinweis:
 - Dies ist ein kollaboratives Projekt. Bitte meldet Fehler direkt.
 
 
+
 # Deutsch
 [Meldeformular zum klinischen Befund für hospitalisierte, laborbestätigte COVID-19 Fälle](https://github.com/lakay/COVID-19_PDF-Reporting/blob/master/forms/covid19_d_editable_V4.pdf)
 (Basiert auf V4 des Originaldokuments)
