@@ -3,7 +3,7 @@ Die Melde-Formulare des Bundesamtes für Gesundheit für Covid19-Fälle können 
 Achtung: 
 - Wir haben keinen offiziellen Auftrag vom BAG. Wir haben in den Formularen nach bestem Wissen und Gewissen alle bereits vorhandenen Eingabefelder digital ergänzt, und nichts entfernt. 
 - Wenn ihr ein Formular von hier verwendet sind die Einreiche-Prozesse des BAG trotzdem einzuhalten.
-- Momentan ist Vieles im Fluss. Auch die Formulare des BAG können sich regelmässig ändern. Bitt überprüft auch die Seite vom Bundesamt für Gesundheit:  https://www.bag.admin.ch/bag/de/home/krankheiten/infektionskrankheiten-bekaempfen/meldesysteme-infektionskrankheiten/meldepflichtige-ik/meldeformulare.html 
+- Momentan ist Vieles im Fluss. Auch die Formulare des BAG können sich regelmässig ändern. Bitte überprüft auch die Seite vom Bundesamt für Gesundheit:  https://www.bag.admin.ch/bag/de/home/krankheiten/infektionskrankheiten-bekaempfen/meldesysteme-infektionskrankheiten/meldepflichtige-ik/meldeformulare.html 
 - Dies ist ein kollaboratives Projekt. Bitte meldet euch, wenn ihr Fehler findet
 
 
