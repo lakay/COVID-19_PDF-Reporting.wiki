@@ -1,10 +1,10 @@
-Die Melde-Formulare des Bundesamtes für Gesundheit für Covid19-Fälle können leider noch nicht auf dem Computer digital ausgefüllt werden. Wir bieten hier eine Möglichkeit an, dieselben Formulare runterzuladen, und dann direkt auf dem Computer auszufüllen. Das Ausfüllen funktioniert am Besten mit dem Programm Acrobat Reader ([https://get.adobe.com/de/reader/](https://get.adobe.com/de/reader/)).
+Die Melde-Formulare des Bundesamtes für Gesundheit für Covid19-Fälle können nicht auf dem Computer digital ausgefüllt werden. Wir bieten eine Möglichkeit an, dieselben Formulare runterzuladen, um sie direkt auf dem Computer ausfüllen zu können. Das Ausfüllen funktioniert am Besten mit dem Programm Acrobat Reader ([https://get.adobe.com/de/reader/](https://get.adobe.com/de/reader/)).
 
-Achtung: 
-- Wir haben keinen offiziellen Auftrag vom BAG. Wir haben in den Formularen nach bestem Wissen und Gewissen alle bereits vorhandenen Eingabefelder digital ergänzt, und nichts entfernt. 
-- Wenn ihr ein Formular von hier verwendet sind die Einreiche-Prozesse des BAG trotzdem einzuhalten.
-- Momentan ist Vieles im Fluss. Auch die Formulare des BAG können sich regelmässig ändern. Bitte überprüft auch die Seite vom Bundesamt für Gesundheit:  https://www.bag.admin.ch/bag/de/home/krankheiten/infektionskrankheiten-bekaempfen/meldesysteme-infektionskrankheiten/meldepflichtige-ik/meldeformulare.html 
-- Dies ist ein kollaboratives Projekt. Bitte meldet euch, wenn ihr Fehler findet
+Hinweis: 
+- Wir haben keinen offiziellen Auftrag vom BAG. Wir haben die Formularen nach bestem Wissen und Gewissen mit allen bereits vorhandenen Eingabefeldern digitalisiert. Es wurde nichts entfernt. 
+- Der Einreiche-Prozess bleibt auch mit diesen Formularen unverändert. Sie können die Daten statt von Hand direkt am PC erfassen.
+- Momentan ist vieles im Fluss. Auch die Formulare des BAG ändern sich regelmässig. Bitte überprüft Sie daher auch die Seite vom Bundesamt für Gesundheit: https://www.bag.admin.ch/bag/de/home/krankheiten/infektionskrankheiten-bekaempfen/meldesysteme-infektionskrankheiten/meldepflichtige-ik/meldeformulare.html
+- Dies ist ein kollaboratives Projekt. Bitte meldet Fehler direkt.
 
 
 # Deutsch
