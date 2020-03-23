@@ -9,10 +9,13 @@ Achtung:
 
 # Deutsch
 [Meldeformular zum klinischen Befund für hospitalisierte, laborbestätigte COVID-19 Fälle](https://github.com/lakay/COVID-19_PDF-Reporting/blob/master/forms/covid19_d_editable_V4.pdf)
+(Basiert auf V4 des Originaldokuments)
 
 [Meldeformular zum klinischen Befund nach Tod ](https://github.com/lakay/COVID-19_PDF-Reporting/blob/master/forms/covid19_EM_d_editable_V1.pdf)
+(Basiert auf V1 des Originaldokuments)
 
 [Laborformular ](https://github.com/lakay/COVID-19_PDF-Reporting/blob/master/forms/labor_covid19_d_editable_V5.pdf)
+(Basiert auf V5 des Originaldokuments)
 
 # Francais
 [Déclaration de résultat clinique pour les cas de COVID-19 hospitalisés confirmés en laboratoire](https://github.com/lakay/COVID-19_PDF-Reporting/blob/master/forms/covid19_f_editable_V4.pdf)
