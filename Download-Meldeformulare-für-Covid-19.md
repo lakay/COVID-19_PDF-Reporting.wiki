@@ -37,11 +37,11 @@ Al momento non è possibile compilare elettronicamente le dichiarazioni di refer
 
 Vi preghiamo di considerare attentamente le indicazioni seguenti:
 
-    Si tratta di un'inizativa autonoma: non abbiamo ricevuto alcun permesso o richiesta dall'OFSP concernente la digitalizzazione delle dichiarazioni.
-    I moduli messi a disposizione dall'OFSP sono stati digitalizzati secondo scienza e coscienza senza tralasciare alcun elemento.
-    Il processo di trasmissione dei referti rimane inalterato. La sola sostanziale differenza consiste nella possibilità di riempire le dichiarazioni elettronicamente.
-    Poichè la situazione è in costante cambiamento i moduli dell'OFSP sono passabili di modifiche. Si prega dunque di consultare il sito dell'OFSP prima di utilizzarli.
-    Questa è un'iniziativa aperta, basta sulla collaborazione. Si prega di comunicare direttamente errori o inesattezze.
+- Si tratta di un'inizativa autonoma: non abbiamo ricevuto alcun permesso o richiesta dall'OFSP concernente la digitalizzazione delle dichiarazioni.
+- I moduli messi a disposizione dall'OFSP sono stati digitalizzati secondo scienza e coscienza senza tralasciare alcun elemento.
+- Il processo di trasmissione dei referti rimane inalterato. La sola sostanziale differenza consiste nella possibilità di riempire le dichiarazioni elettronicamente.
+- Poichè la situazione è in costante cambiamento i moduli dell'OFSP sono passabili di modifiche. Si prega dunque di consultare il sito dell'OFSP prima di utilizzarli.
+- Questa è un'iniziativa aperta, basta sulla collaborazione. Si prega di comunicare direttamente errori o inesattezze.
 
 
 [Dichiarazione di referto clinico di casi di COVID-19 ospedalizzati confermati in laboratorio](https://github.com/lakay/COVID-19_PDF-Reporting/blob/master/forms/covid19_i_editable_V4.pdf)
