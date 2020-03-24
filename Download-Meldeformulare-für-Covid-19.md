@@ -1,8 +1,11 @@
-Die Melde-Formulare des Bundesamtes für Gesundheit für Covid19-Fälle können nicht auf dem Computer digital ausgefüllt werden. Wir bieten eine Möglichkeit an, dieselben Formulare runterzuladen, um sie direkt auf dem Computer ausfüllen zu können. Das Ausfüllen funktioniert am Besten mit dem Programm Acrobat Reader ([https://get.adobe.com/de/reader/](https://get.adobe.com/de/reader/)).
+Die Melde-Formulare des Bundesamtes für Gesundheit für Covid19-Fälle können zur Zeit nicht auf dem Computer digital ausgefüllt werden. 
+Wir bieten eine Möglichkeit an, dieselben Formulare runterzuladen, um sie direkt auf dem Computer ausfüllen zu können. Das Ausfüllen funktioniert nur mit dem Programm Acrobat Reader ([https://get.adobe.com/de/reader/](https://get.adobe.com/de/reader/)).
+
 
 Hinweis: 
 - Wir haben keinen offiziellen Auftrag vom BAG. Wir haben die Formularen nach bestem Wissen und Gewissen mit allen bereits vorhandenen Eingabefeldern digitalisiert. Es wurde nichts entfernt. 
 - Der Einreiche-Prozess bleibt auch mit diesen Formularen unverändert. Sie können die Daten statt von Hand direkt am PC erfassen.
+- Das BAG arbeitet selber an einer digitalen Lösung für das Einreichen der Melde-Formulare.
 - Momentan ist vieles im Fluss. Auch die Formulare des BAG ändern sich regelmässig. Bitte überprüft Sie daher auch die Seite vom Bundesamt für Gesundheit: https://www.bag.admin.ch/bag/de/home/krankheiten/infektionskrankheiten-bekaempfen/meldesysteme-infektionskrankheiten/meldepflichtige-ik/meldeformulare.html
 - Dies ist ein kollaboratives Projekt. Bitte meldet Fehler direkt.
 
